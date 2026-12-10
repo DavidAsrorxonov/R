@@ -9,12 +9,12 @@ data <- data.frame(
   GDP_2020 = c(5000000000000, 1450000000000)
 )
 
-long_data <- data |>
+long_data <- data %>%
   gather(key = "Year_Indicator", value = "Value", -Country, -Year)
 
 print(long_data)
 
-wide_data <- long_data |>
+wide_data <- long_data %>%
   spread(key = Year_Indicator, value = Value)
 
 print(wide_data)
