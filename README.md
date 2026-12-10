@@ -1,57 +1,29 @@
 # R Coursework
 
-A collection of R exercises covering the fundamentals of R programming and data analysis.
+A collection of introductory R exercises focused on programming fundamentals and data analysis.
 
 ## Topics
 
-- Week 2: variables, vectors, basic arithmetic, strings, and data types
-- Week 3: matrices, data frames, CSV input, and indexing
-- Week 4: conditional statements and loop-based summation
-- Week 6: summarizing and grouping the built-in Titanic dataset
-- Week 7: histograms, box plots, and pair plots with the Titanic dataset
-- Week 8: plotting with `ggplot2` and the built-in Iris dataset
-- Week 9: reshaping data between long and wide formats with `tidyverse`
+Exercises cover core R data types and structures, conditional logic and loops, data-frame operations, and visualizations using built-in datasets. Later examples use `ggplot2` and `tidyverse` for plotting and reshaping data.
 
-## Requirements
+## Getting Started
 
-- R 4.0 or later
-- The optional packages used by the exercises:
-  - `ggplot2`
-  - `tidyverse`
-
-Install the optional packages from an R session:
+Install R and the packages required by the relevant exercises:
 
 ```r
 install.packages(c("ggplot2", "tidyverse"))
 ```
 
-## Running the Scripts
-
-Run a script from the repository root:
+Run an exercise from the repository root with `Rscript`, for example:
 
 ```bash
-Rscript week2/test.R
-Rscript week6/index.R
-Rscript week8/hw.R
 Rscript week9/hw.R
 ```
 
-The plotting scripts may open R graphics devices or produce plots when run in an interactive R session.
+## Continuous Integration
 
-One CSV example currently uses a placeholder path. Update `week3/csv.R` to point to the repository's `week3/students.csv` file before running it, for example:
-
-```r
-df <- read.csv("week3/students.csv")
-```
-
-## Syntax Check
-
-The GitHub Actions workflow parses every `.R` file in the repository:
-
-```bash
-Rscript -e 'files <- list.files(".", pattern = "[.]R$", recursive = TRUE, full.names = TRUE); stopifnot(length(files) > 0); invisible(lapply(files, parse)); message("All R scripts parsed successfully.")'
-```
+GitHub Actions checks that all R scripts parse successfully on each push and pull request.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+See [LICENSE](LICENSE).
